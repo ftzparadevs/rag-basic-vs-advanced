@@ -93,3 +93,10 @@ def test_every_non_llm_pipeline_builds_without_an_llm(monkeypatch):
     for name in bench.RETRIEVERS:
         if name not in bench.NEEDS_LLM:
             bench.build(name, None)
+
+
+def test_bootstrap_p_is_a_probability_on_ties():
+    a = [1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 0.0, 0.0]
+    b = [0.0, 1.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0]  # same mean, discrete scores
+    r = paired_bootstrap(a, b)
+    assert r["diff"] == 0 and r["p"] == 1.0

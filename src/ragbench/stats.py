@@ -17,6 +17,8 @@ def paired_bootstrap(a: list[float], b: list[float], n: int = 10_000, seed: int 
     rng = np.random.default_rng(seed)
     means = x[rng.integers(0, x.size, size=(n, x.size))].mean(axis=1)
     lo, hi = np.percentile(means, [2.5, 97.5])
-    # Share of resamples on the other side of zero, doubled; floored at 1/n.
+    # Share of resamples on the other side of zero, doubled; floored at 1/n and capped at 1
+    # (with 0/1 scores many resamples land exactly on zero and count in both tails).
     tail = min((means <= 0).mean(), (means >= 0).mean())
-    return {"diff": float(x.mean()), "ci_low": float(lo), "ci_high": float(hi), "p": float(max(2 * tail, 1 / n))}
+    return {"diff": float(x.mean()), "ci_low": float(lo), "ci_high": float(hi),
+            "p": float(min(1.0, max(2 * tail, 1 / n)))}

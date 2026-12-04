@@ -1,0 +1,3267 @@
+{
+ "meta": {
+  "dataset": "scifact",
+  "pipeline": "oracle",
+  "queries": 300,
+  "docs": 5183,
+  "date": "2026-12-04",
+  "machine": "x86_64, 4 threads, CPU only"
+ },
+ "answers": {
+  "accuracy": 0.55,
+  "grounded": 0.5367,
+  "evidence_shown": 1.0,
+  "invalid_citation": 0.0167,
+  "unparsed": 0.0,
+  "macro_f1": 0.5385,
+  "top_k": 3,
+  "llm_latency_ms_p50": 13568.0,
+  "llm_latency_ms_p95": 23033.1,
+  "samples": [
+   {
+    "claim": "1",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "3",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "14717500"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "5",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "13734012"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "13",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "36",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "11705328"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "42",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "18174210"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "48",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "13734012"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "49",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "5953485"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "50",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "12580014"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "51",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "45638119"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "53",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "45638119"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "54",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "49556906"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "56",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "4709641"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "57",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "4709641"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "70",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "4414547"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "72",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "6076903"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "75",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "4387784"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "94",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "99",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "100",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "4381486"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "113",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "6157837"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "115",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "33872649"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "118",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "6372244"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "124",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "4883040"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "127",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "21598000"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "128",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "129",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "27768226"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "130",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "27768226"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "132",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "7975937"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "133",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "12640810",
+     "16280642"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1, 2]}"
+   },
+   {
+    "claim": "137",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "26016929"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "141",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "14437255"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "142",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "CONTRADICT",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "143",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "SUPPORT",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "146",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "SUPPORT",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "148",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "1084345"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "163",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "18872233"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "171",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "12670680"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "179",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "16322674",
+     "17450673",
+     "23557241"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1, 2, 3]}"
+   },
+   {
+    "claim": "180",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "16966326"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "183",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "12827098"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "185",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "18340282"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "198",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "2177022"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "208",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "13519661"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "212",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "22038539"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "213",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "13625993"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "216",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "21366394"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "217",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "21366394"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "218",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "21366394"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "219",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "21366394"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "230",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "3067015"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "232",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "233",
+    "verdict": "SUPPORT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "4388470"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "236",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "4388470"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "237",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "4942718"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "238",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "239",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "14079881"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "248",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "1568684"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "249",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "1568684"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "261",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "10697096",
+     "1122279"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1, 2]}"
+   },
+   {
+    "claim": "268",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "970012"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "269",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "970012"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "274",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "11614737"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "275",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "4961038"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [3]}"
+   },
+   {
+    "claim": "279",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "14376683"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "294",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "10874408"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "295",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "20310709"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "298",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "39381118"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "300",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "3553087"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "303",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "4388470"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "312",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "6173523"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "314",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "4347374"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "324",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "2014909"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "327",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "17997584"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "338",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "23349986"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "343",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "7873737"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [2]}"
+   },
+   {
+    "claim": "350",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "16927286"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "354",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "8774475"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "362",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "38587347"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "380",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "19005293"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "384",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "13770184"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "385",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "9767444",
+     "9955779"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1, 2]}"
+   },
+   {
+    "claim": "386",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "16495649"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "388",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "399",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "791050"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "410",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "14924526"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "411",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "14924526"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "415",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "SUPPORT",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "421",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "431",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "28937856"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "436",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "14637235"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "437",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "18399038"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "439",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "440",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "443",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "10165258"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "452",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "12804937"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "475",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "18678095"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "478",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "14767844"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "491",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "501",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "17930286"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "502",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "507",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "30774694"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "508",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "513",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "CONTRADICT",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "514",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "16256507"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "516",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "29564505"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "517",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "15663829"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "521",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "34873974"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "525",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "13639330"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "527",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "3863543"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "528",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [5, 6, 7, 9]}"
+   },
+   {
+    "claim": "532",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "12991445"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "533",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "12991445"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "535",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "536",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "16056514"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "539",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "13282296"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "540",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "11886686"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "544",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "24221369"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "549",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "9433958"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "551",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "33499189"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "552",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "1471041"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "554",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "1049501"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "560",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "40096222"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "569",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "23460562"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "575",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "10300888"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "577",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "5289038"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "578",
+    "verdict": "SUPPORT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "8764879"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "587",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "16999023"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "589",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "10984005"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "593",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "SUPPORT",
+    "cited": [
+     "19675911"
+    ],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": [1]}"
+   },
+   {
+    "claim": "597",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "12779444",
+     "25742130",
+     "36355784"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1, 2, 3]}"
+   },
+   {
+    "claim": "598",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "25742130"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "613",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "9638032"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "619",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "20888849"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "623",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "17000834"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "628",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "24512064"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "636",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "24294572"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "637",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "25649714"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "641",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "31554917"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "644",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [32]}"
+   },
+   {
+    "claim": "649",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "12789595"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "659",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "1215116"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "660",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "674",
+    "verdict": "SUPPORT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "2095573"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "684",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "4942718"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "690",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "18750453"
+    ],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": [1]}"
+   },
+   {
+    "claim": "691",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "10991183"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "692",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "24088502"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "693",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "24088502"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "700",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "4350400"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "702",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "4350400"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "715",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "18421962"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "716",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "18421962"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "718",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "17587795"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "721",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "1834762"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "723",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "5531479"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "727",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "728",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "36444198"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "729",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "26851674"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "742",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "32159283"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "743",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "32159283"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "744",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "8460275"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "756",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "2831620"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "759",
+    "verdict": "SUPPORT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "1805641"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "768",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "6421792"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "770",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "15476777"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "775",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "781",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "24338780"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "783",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "40632104"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "784",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "2356950"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "785",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "12471115"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "793",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "8551160"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "800",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "22543403"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "805",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "22180793"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "808",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "36606083"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "811",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "19799455"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1, 4]}"
+   },
+   {
+    "claim": "814",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "33387953"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "820",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "821",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "823",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "15319019"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "830",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "1897324"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "831",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "1897324"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "832",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "30303335"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "834",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "5483793"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "837",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "15928989"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "839",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "1469751"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "845",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "17741440"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "847",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "16787954"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "852",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "13843341"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "859",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "1982286"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "870",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "195689316"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "873",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "1180972",
+     "19307912",
+     "27393799"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1, 2, 3]}"
+   },
+   {
+    "claim": "879",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "8426046"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "880",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "8426046"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "882",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "14803797"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "887",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "18855191"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "903",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "10648422"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "904",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "7370282"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "907",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "6923961"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "911",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "11254556"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "913",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "914",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "921",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "1642727"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "922",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "17077004"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "936",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "5483793"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "956",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "12956194"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "957",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "123859"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "960",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "8780599"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "967",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "2119889",
+     "8997410"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1, 2]}"
+   },
+   {
+    "claim": "971",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "46695481"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [3]}"
+   },
+   {
+    "claim": "975",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "982",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "2988714"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "985",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "6828370"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "993",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "16472469"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1012",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "9745001"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1014",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1019",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "11603066"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1020",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "9433958"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1021",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "9433958"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1024",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [3]}"
+   },
+   {
+    "claim": "1029",
+    "verdict": "SUPPORT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "11899391",
+     "13923140",
+     "13940200"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1, 2, 3]}"
+   },
+   {
+    "claim": "1041",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "16626264"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1049",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "12486491"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1062",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [3, 5]}"
+   },
+   {
+    "claim": "1086",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "39281140"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1088",
+    "verdict": "SUPPORT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "37549932"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1089",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "17628888"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1099",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "7662206"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1100",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "7662206"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1104",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "3898784"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1107",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "20532591"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1110",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "13770184"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1121",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "4456756"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1130",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "17997584"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1132",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "33499189"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1137",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "33370"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1140",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "12009265"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1144",
+    "verdict": "SUPPORT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "10071552"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1146",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "13906581"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1150",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "11369420"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1163",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "15305881"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1175",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1179",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1180",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "31272411"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1185",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "16737210"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1187",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "52873726"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1191",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1194",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "11419230"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1196",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1197",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "25649714"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1199",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1200",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "3441524"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1202",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "3475317"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1204",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "31141365"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1207",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "18909530"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1213",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "14407673"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1216",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "24142891"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1221",
+    "verdict": "SUPPORT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "19736671"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1225",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "9650982"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1226",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "13777138"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1232",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "13905670"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1241",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "4427392"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1245",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "7662395"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1259",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "24341590"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1262",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "44172171"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1266",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "SUPPORT",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1270",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "13900610"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1271",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "13768432"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1272",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "17081238"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1273",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "11041152"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1274",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "12428814",
+     "27731651"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1, 2]}"
+   },
+   {
+    "claim": "1278",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "11335781"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1279",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "11335781"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1280",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "4387784"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1281",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1282",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "23649163"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1290",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "4687948"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1292",
+    "verdict": "SUPPORT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "56893404"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1298",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "11718220"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1303",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "12631697"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1316",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1319",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "16284655"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1320",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "16284655"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1332",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "5304891"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1335",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "27910499"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1336",
+    "verdict": "SUPPORT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "27910499"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1337",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "20231138"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1339",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "15482274"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1344",
+    "verdict": "CONTRADICT",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [
+     "9559146"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1352",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "12885341"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1359",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "11614737"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1362",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1363",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   },
+   {
+    "claim": "1368",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "2425364"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1370",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "2425364"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1379",
+    "verdict": "SUPPORT",
+    "gold": "SUPPORT",
+    "cited": [
+     "16322674",
+     "17450673",
+     "23557241"
+    ],
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1, 2, 3]}"
+   },
+   {
+    "claim": "1382",
+    "verdict": "CONTRADICT",
+    "gold": "CONTRADICT",
+    "cited": [
+     "17755060"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1385",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "306006"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1389",
+    "verdict": "CONTRADICT",
+    "gold": "SUPPORT",
+    "cited": [
+     "23895668"
+    ],
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": [1]}"
+   },
+   {
+    "claim": "1395",
+    "verdict": "NOT_ENOUGH_INFO",
+    "gold": "NOT_ENOUGH_INFO",
+    "cited": [],
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+   }
+  ]
+ },
+ "per_query": {
+  "accuracy": {
+   "1": 1.0,
+   "3": 0.0,
+   "5": 0.0,
+   "13": 1.0,
+   "36": 0.0,
+   "42": 1.0,
+   "48": 1.0,
+   "49": 1.0,
+   "50": 1.0,
+   "51": 1.0,
+   "53": 1.0,
+   "54": 1.0,
+   "56": 0.0,
+   "57": 1.0,
+   "70": 0.0,
+   "72": 0.0,
+   "75": 0.0,
+   "94": 1.0,
+   "99": 1.0,
+   "100": 1.0,
+   "113": 1.0,
+   "115": 1.0,
+   "118": 0.0,
+   "124": 1.0,
+   "127": 0.0,
+   "128": 1.0,
+   "129": 1.0,
+   "130": 1.0,
+   "132": 0.0,
+   "133": 0.0,
+   "137": 1.0,
+   "141": 1.0,
+   "142": 0.0,
+   "143": 0.0,
+   "146": 0.0,
+   "148": 0.0,
+   "163": 1.0,
+   "171": 1.0,
+   "179": 1.0,
+   "180": 1.0,
+   "183": 1.0,
+   "185": 1.0,
+   "198": 0.0,
+   "208": 0.0,
+   "212": 1.0,
+   "213": 0.0,
+   "216": 1.0,
+   "217": 1.0,
+   "218": 1.0,
+   "219": 1.0,
+   "230": 1.0,
+   "232": 1.0,
+   "233": 0.0,
+   "236": 1.0,
+   "237": 0.0,
+   "238": 1.0,
+   "239": 1.0,
+   "248": 1.0,
+   "249": 1.0,
+   "261": 1.0,
+   "268": 0.0,
+   "269": 0.0,
+   "274": 1.0,
+   "275": 1.0,
+   "279": 0.0,
+   "294": 0.0,
+   "295": 1.0,
+   "298": 1.0,
+   "300": 0.0,
+   "303": 0.0,
+   "312": 0.0,
+   "314": 1.0,
+   "324": 0.0,
+   "327": 0.0,
+   "338": 1.0,
+   "343": 0.0,
+   "350": 0.0,
+   "354": 0.0,
+   "362": 0.0,
+   "380": 1.0,
+   "384": 0.0,
+   "385": 1.0,
+   "386": 1.0,
+   "388": 1.0,
+   "399": 1.0,
+   "410": 0.0,
+   "411": 0.0,
+   "415": 0.0,
+   "421": 1.0,
+   "431": 0.0,
+   "436": 0.0,
+   "437": 0.0,
+   "439": 1.0,
+   "440": 1.0,
+   "443": 1.0,
+   "452": 1.0,
+   "475": 1.0,
+   "478": 0.0,
+   "491": 1.0,
+   "501": 0.0,
+   "502": 1.0,
+   "507": 0.0,
+   "508": 1.0,
+   "513": 0.0,
+   "514": 0.0,
+   "516": 1.0,
+   "517": 0.0,
+   "521": 0.0,
+   "525": 1.0,
+   "527": 0.0,
+   "528": 1.0,
+   "532": 1.0,
+   "533": 1.0,
+   "535": 1.0,
+   "536": 1.0,
+   "539": 0.0,
+   "540": 1.0,
+   "544": 0.0,
+   "549": 1.0,
+   "551": 0.0,
+   "552": 0.0,
+   "554": 0.0,
+   "560": 0.0,
+   "569": 0.0,
+   "575": 0.0,
+   "577": 0.0,
+   "578": 0.0,
+   "587": 0.0,
+   "589": 0.0,
+   "593": 0.0,
+   "597": 1.0,
+   "598": 1.0,
+   "613": 1.0,
+   "619": 1.0,
+   "623": 0.0,
+   "628": 0.0,
+   "636": 0.0,
+   "637": 0.0,
+   "641": 1.0,
+   "644": 0.0,
+   "649": 0.0,
+   "659": 0.0,
+   "660": 1.0,
+   "674": 0.0,
+   "684": 0.0,
+   "690": 1.0,
+   "691": 0.0,
+   "692": 1.0,
+   "693": 1.0,
+   "700": 0.0,
+   "702": 0.0,
+   "715": 0.0,
+   "716": 0.0,
+   "718": 1.0,
+   "721": 1.0,
+   "723": 1.0,
+   "727": 1.0,
+   "728": 1.0,
+   "729": 1.0,
+   "742": 0.0,
+   "743": 1.0,
+   "744": 0.0,
+   "756": 1.0,
+   "759": 0.0,
+   "768": 0.0,
+   "770": 0.0,
+   "775": 1.0,
+   "781": 1.0,
+   "783": 0.0,
+   "784": 1.0,
+   "785": 0.0,
+   "793": 1.0,
+   "800": 0.0,
+   "805": 1.0,
+   "808": 0.0,
+   "811": 1.0,
+   "814": 0.0,
+   "820": 1.0,
+   "821": 1.0,
+   "823": 0.0,
+   "830": 0.0,
+   "831": 0.0,
+   "832": 1.0,
+   "834": 0.0,
+   "837": 1.0,
+   "839": 1.0,
+   "845": 1.0,
+   "847": 1.0,
+   "852": 1.0,
+   "859": 1.0,
+   "870": 0.0,
+   "873": 1.0,
+   "879": 1.0,
+   "880": 0.0,
+   "882": 1.0,
+   "887": 0.0,
+   "903": 1.0,
+   "904": 1.0,
+   "907": 0.0,
+   "911": 1.0,
+   "913": 1.0,
+   "914": 1.0,
+   "921": 0.0,
+   "922": 1.0,
+   "936": 0.0,
+   "956": 0.0,
+   "957": 1.0,
+   "960": 1.0,
+   "967": 1.0,
+   "971": 1.0,
+   "975": 1.0,
+   "982": 1.0,
+   "985": 0.0,
+   "993": 1.0,
+   "1012": 1.0,
+   "1014": 1.0,
+   "1019": 0.0,
+   "1020": 0.0,
+   "1021": 1.0,
+   "1024": 1.0,
+   "1029": 0.0,
+   "1041": 1.0,
+   "1049": 1.0,
+   "1062": 0.0,
+   "1086": 1.0,
+   "1088": 0.0,
+   "1089": 1.0,
+   "1099": 0.0,
+   "1100": 0.0,
+   "1104": 0.0,
+   "1107": 0.0,
+   "1110": 1.0,
+   "1121": 1.0,
+   "1130": 1.0,
+   "1132": 0.0,
+   "1137": 1.0,
+   "1140": 1.0,
+   "1144": 0.0,
+   "1146": 1.0,
+   "1150": 1.0,
+   "1163": 1.0,
+   "1175": 1.0,
+   "1179": 1.0,
+   "1180": 1.0,
+   "1185": 0.0,
+   "1187": 0.0,
+   "1191": 1.0,
+   "1194": 0.0,
+   "1196": 1.0,
+   "1197": 0.0,
+   "1199": 1.0,
+   "1200": 0.0,
+   "1202": 1.0,
+   "1204": 0.0,
+   "1207": 0.0,
+   "1213": 0.0,
+   "1216": 0.0,
+   "1221": 0.0,
+   "1225": 1.0,
+   "1226": 0.0,
+   "1232": 1.0,
+   "1241": 1.0,
+   "1245": 0.0,
+   "1259": 1.0,
+   "1262": 1.0,
+   "1266": 0.0,
+   "1270": 1.0,
+   "1271": 1.0,
+   "1272": 0.0,
+   "1273": 1.0,
+   "1274": 0.0,
+   "1278": 0.0,
+   "1279": 0.0,
+   "1280": 0.0,
+   "1281": 1.0,
+   "1282": 0.0,
+   "1290": 1.0,
+   "1292": 0.0,
+   "1298": 1.0,
+   "1303": 1.0,
+   "1316": 1.0,
+   "1319": 0.0,
+   "1320": 1.0,
+   "1332": 0.0,
+   "1335": 0.0,
+   "1336": 0.0,
+   "1337": 1.0,
+   "1339": 1.0,
+   "1344": 0.0,
+   "1352": 1.0,
+   "1359": 1.0,
+   "1362": 1.0,
+   "1363": 1.0,
+   "1368": 1.0,
+   "1370": 1.0,
+   "1379": 1.0,
+   "1382": 1.0,
+   "1385": 0.0,
+   "1389": 0.0,
+   "1395": 1.0
+  },
+  "grounded": {
+   "1": 1.0,
+   "3": 0.0,
+   "5": 0.0,
+   "13": 1.0,
+   "36": 0.0,
+   "42": 1.0,
+   "48": 1.0,
+   "49": 1.0,
+   "50": 1.0,
+   "51": 1.0,
+   "53": 1.0,
+   "54": 1.0,
+   "56": 0.0,
+   "57": 1.0,
+   "70": 0.0,
+   "72": 0.0,
+   "75": 0.0,
+   "94": 1.0,
+   "99": 1.0,
+   "100": 1.0,
+   "113": 1.0,
+   "115": 1.0,
+   "118": 0.0,
+   "124": 1.0,
+   "127": 0.0,
+   "128": 1.0,
+   "129": 1.0,
+   "130": 1.0,
+   "132": 0.0,
+   "133": 0.0,
+   "137": 1.0,
+   "141": 1.0,
+   "142": 0.0,
+   "143": 0.0,
+   "146": 0.0,
+   "148": 0.0,
+   "163": 1.0,
+   "171": 1.0,
+   "179": 1.0,
+   "180": 1.0,
+   "183": 1.0,
+   "185": 1.0,
+   "198": 0.0,
+   "208": 0.0,
+   "212": 1.0,
+   "213": 0.0,
+   "216": 1.0,
+   "217": 1.0,
+   "218": 1.0,
+   "219": 1.0,
+   "230": 1.0,
+   "232": 1.0,
+   "233": 0.0,
+   "236": 1.0,
+   "237": 0.0,
+   "238": 1.0,
+   "239": 1.0,
+   "248": 1.0,
+   "249": 1.0,
+   "261": 1.0,
+   "268": 0.0,
+   "269": 0.0,
+   "274": 1.0,
+   "275": 1.0,
+   "279": 0.0,
+   "294": 0.0,
+   "295": 1.0,
+   "298": 1.0,
+   "300": 0.0,
+   "303": 0.0,
+   "312": 0.0,
+   "314": 1.0,
+   "324": 0.0,
+   "327": 0.0,
+   "338": 1.0,
+   "343": 0.0,
+   "350": 0.0,
+   "354": 0.0,
+   "362": 0.0,
+   "380": 1.0,
+   "384": 0.0,
+   "385": 1.0,
+   "386": 1.0,
+   "388": 1.0,
+   "399": 1.0,
+   "410": 0.0,
+   "411": 0.0,
+   "415": 0.0,
+   "421": 1.0,
+   "431": 0.0,
+   "436": 0.0,
+   "437": 0.0,
+   "439": 1.0,
+   "440": 1.0,
+   "443": 1.0,
+   "452": 1.0,
+   "475": 1.0,
+   "478": 0.0,
+   "491": 1.0,
+   "501": 0.0,
+   "502": 1.0,
+   "507": 0.0,
+   "508": 1.0,
+   "513": 0.0,
+   "514": 0.0,
+   "516": 1.0,
+   "517": 0.0,
+   "521": 0.0,
+   "525": 1.0,
+   "527": 0.0,
+   "528": 0.0,
+   "532": 1.0,
+   "533": 1.0,
+   "535": 1.0,
+   "536": 1.0,
+   "539": 0.0,
+   "540": 1.0,
+   "544": 0.0,
+   "549": 1.0,
+   "551": 0.0,
+   "552": 0.0,
+   "554": 0.0,
+   "560": 0.0,
+   "569": 0.0,
+   "575": 0.0,
+   "577": 0.0,
+   "578": 0.0,
+   "587": 0.0,
+   "589": 0.0,
+   "593": 0.0,
+   "597": 1.0,
+   "598": 1.0,
+   "613": 1.0,
+   "619": 1.0,
+   "623": 0.0,
+   "628": 0.0,
+   "636": 0.0,
+   "637": 0.0,
+   "641": 0.0,
+   "644": 0.0,
+   "649": 0.0,
+   "659": 0.0,
+   "660": 1.0,
+   "674": 0.0,
+   "684": 0.0,
+   "690": 1.0,
+   "691": 0.0,
+   "692": 1.0,
+   "693": 1.0,
+   "700": 0.0,
+   "702": 0.0,
+   "715": 0.0,
+   "716": 0.0,
+   "718": 1.0,
+   "721": 1.0,
+   "723": 1.0,
+   "727": 1.0,
+   "728": 1.0,
+   "729": 1.0,
+   "742": 0.0,
+   "743": 1.0,
+   "744": 0.0,
+   "756": 1.0,
+   "759": 0.0,
+   "768": 0.0,
+   "770": 0.0,
+   "775": 1.0,
+   "781": 1.0,
+   "783": 0.0,
+   "784": 1.0,
+   "785": 0.0,
+   "793": 1.0,
+   "800": 0.0,
+   "805": 1.0,
+   "808": 0.0,
+   "811": 1.0,
+   "814": 0.0,
+   "820": 1.0,
+   "821": 1.0,
+   "823": 0.0,
+   "830": 0.0,
+   "831": 0.0,
+   "832": 1.0,
+   "834": 0.0,
+   "837": 1.0,
+   "839": 1.0,
+   "845": 1.0,
+   "847": 1.0,
+   "852": 1.0,
+   "859": 1.0,
+   "870": 0.0,
+   "873": 1.0,
+   "879": 1.0,
+   "880": 0.0,
+   "882": 1.0,
+   "887": 0.0,
+   "903": 1.0,
+   "904": 1.0,
+   "907": 0.0,
+   "911": 1.0,
+   "913": 1.0,
+   "914": 1.0,
+   "921": 0.0,
+   "922": 1.0,
+   "936": 0.0,
+   "956": 0.0,
+   "957": 1.0,
+   "960": 1.0,
+   "967": 1.0,
+   "971": 1.0,
+   "975": 1.0,
+   "982": 1.0,
+   "985": 0.0,
+   "993": 1.0,
+   "1012": 1.0,
+   "1014": 1.0,
+   "1019": 0.0,
+   "1020": 0.0,
+   "1021": 1.0,
+   "1024": 0.0,
+   "1029": 0.0,
+   "1041": 0.0,
+   "1049": 1.0,
+   "1062": 0.0,
+   "1086": 1.0,
+   "1088": 0.0,
+   "1089": 1.0,
+   "1099": 0.0,
+   "1100": 0.0,
+   "1104": 0.0,
+   "1107": 0.0,
+   "1110": 1.0,
+   "1121": 1.0,
+   "1130": 1.0,
+   "1132": 0.0,
+   "1137": 1.0,
+   "1140": 1.0,
+   "1144": 0.0,
+   "1146": 1.0,
+   "1150": 1.0,
+   "1163": 1.0,
+   "1175": 1.0,
+   "1179": 1.0,
+   "1180": 1.0,
+   "1185": 0.0,
+   "1187": 0.0,
+   "1191": 1.0,
+   "1194": 0.0,
+   "1196": 1.0,
+   "1197": 0.0,
+   "1199": 1.0,
+   "1200": 0.0,
+   "1202": 1.0,
+   "1204": 0.0,
+   "1207": 0.0,
+   "1213": 0.0,
+   "1216": 0.0,
+   "1221": 0.0,
+   "1225": 1.0,
+   "1226": 0.0,
+   "1232": 1.0,
+   "1241": 1.0,
+   "1245": 0.0,
+   "1259": 1.0,
+   "1262": 1.0,
+   "1266": 0.0,
+   "1270": 1.0,
+   "1271": 1.0,
+   "1272": 0.0,
+   "1273": 1.0,
+   "1274": 0.0,
+   "1278": 0.0,
+   "1279": 0.0,
+   "1280": 0.0,
+   "1281": 1.0,
+   "1282": 0.0,
+   "1290": 1.0,
+   "1292": 0.0,
+   "1298": 1.0,
+   "1303": 1.0,
+   "1316": 1.0,
+   "1319": 0.0,
+   "1320": 1.0,
+   "1332": 0.0,
+   "1335": 0.0,
+   "1336": 0.0,
+   "1337": 1.0,
+   "1339": 1.0,
+   "1344": 0.0,
+   "1352": 1.0,
+   "1359": 1.0,
+   "1362": 1.0,
+   "1363": 1.0,
+   "1368": 1.0,
+   "1370": 1.0,
+   "1379": 1.0,
+   "1382": 1.0,
+   "1385": 0.0,
+   "1389": 0.0,
+   "1395": 1.0
+  }
+ },
+ "llm": {
+  "model": "rag",
+  "prompt_tokens": 132647,
+  "completion_tokens": 5210,
+  "gateway": {
+   "cost_usd": 0.01587,
+   "requests": 300.0,
+   "input_tokens": 132647.0,
+   "output_tokens": 5210.0
+  }
+ }
+}
