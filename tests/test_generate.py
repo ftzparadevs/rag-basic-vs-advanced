@@ -79,3 +79,17 @@ switchyard_tokens_total{direction="output",key="bench",provider="local"} 40
 switchyard_requests_total{alias="rag",code="200",key="bench"} 3
 switchyard_requests_total{alias="rag",code="429",key="bench"} 1"""
     assert parse_metrics(text) == {"cost_usd": 0.25, "input_tokens": 1000, "output_tokens": 40, "requests": 4}
+
+
+def test_every_non_llm_pipeline_builds_without_an_llm(monkeypatch):
+    from ragbench import bench
+
+    class _Stub:
+        def __init__(self, *a, **k):
+            self.name = "stub"
+
+    for cls in ("Dense", "Rerank"):  # avoid loading ONNX models in a unit test
+        monkeypatch.setattr(bench, cls, _Stub)
+    for name in bench.RETRIEVERS:
+        if name not in bench.NEEDS_LLM:
+            bench.build(name, None)

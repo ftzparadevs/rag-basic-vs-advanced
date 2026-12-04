@@ -6,6 +6,7 @@ on:
     inputs:
       model: { description: Ollama model answering and rewriting, default: "llama3.2:3b" }
       limit: { description: first N queries only (empty = all), default: "" }
+      datasets: { description: "which matrices to run", type: choice, options: [both, nfcorpus, scifact], default: both }
 permissions: { contents: read }
 
 env:
@@ -31,6 +32,7 @@ jobs:
   nfcorpus:
     # Retrieval only: NFCorpus has graded relevance but no verdicts to check answers against.
     needs: prepare
+    if: inputs.datasets != 'scifact'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -49,6 +51,7 @@ jobs:
   scifact:
     # Retrieval and answers. Every LLM call goes through switchyard, which meters tokens and cost.
     needs: prepare
+    if: inputs.datasets != 'nfcorpus'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     strategy:

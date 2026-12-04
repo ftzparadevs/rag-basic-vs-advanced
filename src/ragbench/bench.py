@@ -52,7 +52,11 @@ def build(name: str, llm: ChatClient | None) -> Retriever:
     if name == "hyde":
         return HyDE(dense, llm)
     hybrid = Hybrid(BM25(), dense)
-    return {"hybrid": hybrid, "hybrid+rerank": Rerank(hybrid), "multiquery": MultiQuery(hybrid, llm)}[name]
+    if name == "hybrid+rerank":
+        return Rerank(hybrid)
+    if name == "multiquery":
+        return MultiQuery(hybrid, llm)
+    return hybrid
 
 
 def pct(xs: list[float], q: float) -> float:
