@@ -9,6 +9,12 @@ Set Padding 18
 Set TypingSpeed 25ms
 Set Theme "Catppuccin Mocha"
 
+# onnxruntime prints a hardware-probing warning on CI runners from native code; keep it off the recording.
+Hide
+Type "exec 2>/dev/null && clear"
+Enter
+Show
+
 Type "# one SciFact claim, end to end: hybrid retrieval -> switchyard -> llama3.2:3b, checked against the gold label"
 Enter
 Sleep 1s

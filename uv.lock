@@ -873,7 +873,6 @@ dependencies = [
     { name = "bm25s" },
     { name = "fastembed" },
     { name = "numpy" },
-    { name = "onnxruntime" },
     { name = "pystemmer" },
 ]
 
@@ -888,7 +887,6 @@ requires-dist = [
     { name = "bm25s", specifier = ">=0.3.17" },
     { name = "fastembed", specifier = ">=0.9.1" },
     { name = "numpy", specifier = ">=2.5.5" },
-    { name = "onnxruntime", specifier = ">=1.32.0" },
     { name = "pystemmer", specifier = ">=3.1.0" },
 ]
 
