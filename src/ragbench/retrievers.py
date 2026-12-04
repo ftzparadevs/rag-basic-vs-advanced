@@ -8,6 +8,7 @@ Every retriever exposes the same two calls, so the benchmark treats them alike:
 from __future__ import annotations
 
 import hashlib
+import re
 from pathlib import Path
 from typing import Protocol
 
@@ -117,7 +118,8 @@ class Hybrid:
         self.lexical, self.dense, self.depth = lexical, dense, depth
 
     def index(self, doc_ids: list[str], docs: list[str]) -> None:
-        pass  # shares the already-built indexes of its parts
+        self.lexical.index(doc_ids, docs)
+        self.dense.index(doc_ids, docs)  # embeddings are cached on disk, so re-indexing is cheap
 
     def search(self, query: str, k: int) -> list[Hit]:
         return rrf([self.lexical.search(query, self.depth), self.dense.search(query, self.depth)], k)
@@ -137,6 +139,7 @@ class Rerank:
         self._docs: dict[str, str] = {}
 
     def index(self, doc_ids: list[str], docs: list[str]) -> None:
+        self.first_stage.index(doc_ids, docs)
         self._docs = dict(zip(doc_ids, docs))
 
     def search(self, query: str, k: int) -> list[Hit]:
@@ -161,12 +164,38 @@ class HyDE:
         self.dense, self.llm = dense, llm
 
     def index(self, doc_ids: list[str], docs: list[str]) -> None:
-        pass
+        self.dense.index(doc_ids, docs)
 
     def search(self, query: str, k: int) -> list[Hit]:
         passage = self.llm.complete(self.PROMPT.format(q=query))
         v = self.dense.embed_query(query) + self.dense.embed_query(passage)
         return self.dense.search_vector(v / np.linalg.norm(v), k)
+
+
+class MultiQuery:
+    """Query rewriting (RAG-Fusion style): an LLM writes alternative phrasings, each one goes
+    through the first-stage retriever, and all rankings (original included) are fused with RRF."""
+
+    PROMPT = ("Rewrite the search query below in {n} different ways that a scientist might use to "
+              "find evidence about it: use synonyms, expand abbreviations, vary the wording. "
+              "One rewrite per line, no numbering, nothing else.\n\nQuery: {q}")
+
+    def __init__(self, first_stage: Retriever, llm: ChatClient, n: int = 3) -> None:
+        self.name = f"multiquery[{llm.model}] + {first_stage.name}"
+        self.first_stage, self.llm, self.n = first_stage, llm, n
+
+    def index(self, doc_ids: list[str], docs: list[str]) -> None:
+        self.first_stage.index(doc_ids, docs)
+
+    def rewrites(self, query: str) -> list[str]:
+        lines = self.llm.complete(self.PROMPT.format(n=self.n, q=query)).splitlines()
+        # Drop list markers ("1.", "2)", "-") but not numbers that belong to the query ("1,000 genomes").
+        cleaned = (re.sub(r"^\s*(?:[-*\u2022]|\d+[.)])\s+", "", ln).strip() for ln in lines)
+        return [q for q in cleaned if q][: self.n]
+
+    def search(self, query: str, k: int) -> list[Hit]:
+        queries = [query, *self.rewrites(query)]
+        return rrf([self.first_stage.search(q, 100) for q in queries], k)
 
 
 class ChatClient:
@@ -176,11 +205,11 @@ class ChatClient:
         self.base_url, self.api_key, self.model, self.timeout = base_url.rstrip("/"), api_key, model, timeout
         self.prompt_tokens = self.completion_tokens = 0
 
-    def complete(self, prompt: str) -> str:
+    def complete(self, prompt: str, max_tokens: int = 200) -> str:
         import json
         import urllib.request
 
-        body = json.dumps({"model": self.model, "temperature": 0, "max_tokens": 200,
+        body = json.dumps({"model": self.model, "temperature": 0, "max_tokens": max_tokens,
                            "messages": [{"role": "user", "content": prompt}]}).encode()
         req = urllib.request.Request(f"{self.base_url}/chat/completions", data=body, headers={
             "Content-Type": "application/json", "Authorization": f"Bearer {self.api_key}"})

@@ -1,0 +1,75 @@
+name: benchmark
+# Reproduces every table in the README from scratch. On demand: the LLM rows take a few hours
+# of CPU, spread over parallel jobs.
+on:
+  workflow_dispatch:
+    inputs:
+      model: { description: Ollama model answering and rewriting, default: "llama3.2:3b" }
+      limit: { description: first N queries only (empty = all), default: "" }
+permissions: { contents: read }
+
+env:
+  OLLAMA_IMAGE: ollama/ollama:0.40.21@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd
+  SWITCHYARD_IMAGE: ghcr.io/ftzparadevs/switchyard:v0.1.0@sha256:e5125e37737e4512f24534b9a40be4cac5f4bf616d3a8985cb4cc6db1ed6c755
+  LIMIT: ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+
+jobs:
+  nfcorpus:
+    # Retrieval only: NFCorpus has graded relevance but no verdicts to check answers against.
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { pipeline: [bm25, dense, hybrid, bm25+rerank, hybrid+rerank] }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uv sync --locked
+      - run: uv run ragbench run --dataset nfcorpus --pipeline "${{ matrix.pipeline }}" $LIMIT
+      - uses: actions/upload-artifact@v7
+        with: { name: "run-nfcorpus-${{ strategy.job-index }}", path: results/runs/ }
+
+  scifact:
+    # Retrieval and answers. Every LLM call goes through switchyard, which meters tokens and cost.
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        pipeline: [closed-book, bm25, dense, hybrid, bm25+rerank, hybrid+rerank, hyde, multiquery, oracle]
+    env: { LLM_API_KEY: bench-key-not-a-secret-01 }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uv sync --locked
+      - uses: ./.github/actions/llm-stack
+        with: { model: "${{ inputs.model }}", api-key: "${{ env.LLM_API_KEY }}" }
+      - run: |
+          uv run ragbench run --dataset scifact --pipeline "${{ matrix.pipeline }}" --answer $LIMIT \
+            --llm-base-url http://localhost:8080/v1
+      - uses: actions/upload-artifact@v7
+        with: { name: "run-scifact-${{ strategy.job-index }}", path: results/runs/ }
+
+  report:
+    needs: [nfcorpus, scifact]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uv sync --locked
+      - uses: actions/download-artifact@v8
+        with: { pattern: "run-*", path: results/runs, merge-multiple: true }
+      - run: uv run ragbench report
+      - name: BM25 matches the published baselines (BEIR, Thakur et al. 2021)
+        if: ${{ !inputs.limit }}
+        run: |
+          uv run python - <<'PY'
+          import json
+          for ds, paper in [("scifact", 0.665), ("nfcorpus", 0.325)]:
+              got = json.load(open(f"results/runs/{ds}__bm25.json"))["retrieval"]["ndcg@10"]
+              print(f"{ds}: bm25 ndcg@10 = {got} (paper {paper})")
+              assert abs(got - paper) < 0.03, f"{ds}: BM25 drifted from the published number"
+          PY
+      - uses: actions/upload-artifact@v7
+        with: { name: results, path: results/ }

@@ -14,6 +14,9 @@ def test_bm25_finds_stemmed_match():
 class _FakeFirstStage:
     name = "fake"
 
+    def index(self, doc_ids, docs):
+        pass
+
     def search(self, query, k):
         return [(f"d{i}", 1.0 / (i + 1)) for i in range(k)]
 

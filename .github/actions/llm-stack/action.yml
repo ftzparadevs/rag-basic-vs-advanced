@@ -1,0 +1,40 @@
+name: llm-stack
+description: >
+  Local LLM behind the switchyard gateway: Ollama serving one model, switchyard in front of it
+  (image signature verified with cosign first). Leaves an OpenAI-compatible endpoint on :8080.
+inputs:
+  model: { description: Ollama model tag, required: true }
+  api-key: { description: virtual key the benchmark will use, required: true }
+runs:
+  using: composite
+  steps:
+    - uses: actions/cache@v6
+      with:
+        path: ~/ollama-models
+        key: ollama-${{ inputs.model }}
+    - uses: sigstore/cosign-installer@v4
+    - name: Verify the gateway image was built and signed by the switchyard release workflow
+      shell: bash
+      run: |
+        cosign verify "$SWITCHYARD_IMAGE" \
+          --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+          --certificate-identity-regexp '^https://github.com/ftzparadevs/switchyard/\.github/workflows/release\.yml@refs/tags/v' \
+          > /dev/null && echo "signature ok: $SWITCHYARD_IMAGE"
+    - name: Start Ollama and pull the model
+      shell: bash
+      run: |
+        mkdir -p ~/ollama-models
+        docker run -d --name ollama --network host -e OLLAMA_MODELS=/models -e OLLAMA_CONTEXT_LENGTH=4096 \
+          -v ~/ollama-models:/models "$OLLAMA_IMAGE"
+        timeout 60 bash -c 'until curl -sf localhost:11434/api/version; do sleep 1; done'
+        docker exec ollama ollama pull "${{ inputs.model }}"
+    - name: Start switchyard
+      shell: bash
+      run: |
+        docker run -d --name switchyard --network host \
+          -e RAG_MODEL="${{ inputs.model }}" -e SWITCHYARD_KEY_BENCH="${{ inputs.api-key }}" \
+          -v "$GITHUB_WORKSPACE/deploy/switchyard.yaml:/etc/switchyard/config.yaml:ro" "$SWITCHYARD_IMAGE"
+        timeout 30 bash -c 'until curl -sf localhost:8080/healthz; do sleep 1; done'
+        curl -sf localhost:8080/v1/chat/completions -H "Authorization: Bearer ${{ inputs.api-key }}" \
+          -d '{"model":"rag","max_tokens":5,"messages":[{"role":"user","content":"Say ok."}]}' > /dev/null
+        echo "gateway up, model warm"

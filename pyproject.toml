@@ -1,6 +1,6 @@
 [project]
 name = "ragbench"
-version = "0.1.0"
+version = "0.2.0"
 description = "Measure what each advanced RAG technique buys: BM25, dense, hybrid RRF, cross-encoder reranking and HyDE on BEIR"
 readme = "README.md"
 authors = [

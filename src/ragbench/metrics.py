@@ -27,11 +27,16 @@ def mrr_at_k(ranking: Ranking, rel: Judgments, k: int) -> float:
     return 0.0
 
 
+METRICS = {"ndcg@10": (ndcg_at_k, 10), "recall@10": (recall_at_k, 10),
+           "recall@100": (recall_at_k, 100), "mrr@10": (mrr_at_k, 10)}
+
+
+def per_query(run: dict[str, Ranking], qrels: dict[str, Judgments]) -> dict[str, dict[str, float]]:
+    """metric -> query id -> score, for every judged query; a query missing from the run scores 0.
+    Kept per query so pipelines can be compared with a paired test (stats.py)."""
+    return {name: {q: fn(run.get(q, []), rel, k) for q, rel in qrels.items()} for name, (fn, k) in METRICS.items()}
+
+
 def evaluate(run: dict[str, Ranking], qrels: dict[str, Judgments]) -> dict[str, float]:
-    """Mean of each metric over every judged query; a query missing from the run scores 0."""
-    names = {"ndcg@10": (ndcg_at_k, 10), "recall@10": (recall_at_k, 10),
-             "recall@100": (recall_at_k, 100), "mrr@10": (mrr_at_k, 10)}
-    out = {}
-    for name, (fn, k) in names.items():
-        out[name] = sum(fn(run.get(q, []), rel, k) for q, rel in qrels.items()) / len(qrels)
-    return out
+    """Mean of each metric over every judged query."""
+    return {name: sum(s.values()) / len(s) for name, s in per_query(run, qrels).items()}

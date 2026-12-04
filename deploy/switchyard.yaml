@@ -1,0 +1,29 @@
+# switchyard (github.com/ftzparadevs/switchyard) in front of a local Ollama model.
+# The benchmark talks to the "rag" alias with a virtual key; the gateway meters tokens and cost.
+listen: ":8080"
+
+providers:
+  - name: local
+    type: openai
+    base_url: http://localhost:11434/v1
+
+routes:
+  rag:
+    - target: "local/${RAG_MODEL}"
+
+keys:
+  - name: bench
+    key: ${SWITCHYARD_KEY_BENCH}
+    rpm: 0
+
+# The local model costs nothing to call, so cost is *projected*: the gateway prices the same
+# token counts at Claude Haiku 5.5's list price for prompts under 100k tokens
+# (USD 0.10 in / 0.50 out per million, platform.claude.com/docs/en/about-claude/pricing, 2026-12-04).
+# Token counts come from the local model's tokenizer, so treat the figure as an estimate.
+pricing:
+  "${RAG_MODEL}": { input: 0.10, output: 0.50 }
+
+retry:    { max_attempts: 2, base_backoff: 500ms, max_backoff: 5s }
+breaker:  { threshold: 5, cooldown: 30s }
+cache:    { max_entries: 10000, ttl: 6h }
+timeouts: { upstream: 300s }
