@@ -1,0 +1,38 @@
+name: ci
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run pytest -q
+
+  benchmark:
+    # Reproduces the result tables from scratch on a fresh runner and fails if BM25
+    # drifts from the BEIR paper, which would mean the data or metrics are broken.
+    needs: test
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+      - run: uv sync --locked
+      - run: uv run ragbench --datasets scifact nfcorpus
+      - name: BM25 matches the published baseline (BEIR, Thakur et al. 2021)
+        run: |
+          uv run python - <<'PY'
+          import json
+          r = {x["pipeline"]: x for x in json.load(open("results/scifact.json"))["results"]}
+          got, paper = r["bm25"]["ndcg@10"], 0.665
+          print(f"bm25 ndcg@10 = {got} (paper {paper})")
+          assert abs(got - paper) < 0.03, "BM25 baseline drifted from the published number"
+          PY
+      - uses: actions/upload-artifact@v7
+        with: { name: results, path: results/ }

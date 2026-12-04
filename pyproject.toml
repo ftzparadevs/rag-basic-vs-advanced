@@ -1,0 +1,28 @@
+[project]
+name = "ragbench"
+version = "0.1.0"
+description = "Measure what each advanced RAG technique buys: BM25, dense, hybrid RRF, cross-encoder reranking and HyDE on BEIR"
+readme = "README.md"
+authors = [
+    { name = "Gustavo Fontes" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "bm25s>=0.3.17",
+    "fastembed>=0.9.1",
+    "numpy>=2.5.5",
+    "pystemmer>=3.1.0",
+]
+
+[project.scripts]
+ragbench = "ragbench.bench:main"
+
+[build-system]
+requires = ["uv_build>=0.11.29,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
