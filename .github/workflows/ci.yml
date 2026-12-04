@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv sync --locked
       - run: uv run ruff check .
       - run: uv run pytest -q
@@ -22,7 +22,7 @@ jobs:
     if: github.event_name == 'push'
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv sync --locked
       - run: uv run ragbench --datasets scifact nfcorpus
       - name: BM25 matches the published baseline (BEIR, Thakur et al. 2021)
