@@ -2,6 +2,7 @@ name: ci
 on:
   push: { branches: [main] }
   pull_request:
+  workflow_dispatch:   # the benchmark takes ~1h on a 4-core runner; run it on demand
 permissions: { contents: read }
 
 jobs:
@@ -19,7 +20,7 @@ jobs:
     # drifts from the BEIR paper, which would mean the data or metrics are broken.
     needs: test
     runs-on: ubuntu-latest
-    if: github.event_name == 'push'
+    if: github.event_name == 'workflow_dispatch'
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.4.2

@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "dataset": "scifact",
+    "docs": 5183,
+    "queries": 300,
+    "date": "2026-12-04",
+    "machine": "x86_64, 4 threads, CPU only"
+  },
+  "results": [
+    {
+      "pipeline": "bm25",
+      "ndcg@10": 0.6762,
+      "recall@10": 0.8013,
+      "recall@100": 0.9127,
+      "mrr@10": 0.6413,
+      "latency_ms_p50": 0.1,
+      "latency_ms_p95": 0.24,
+      "index_s": 0.4
+    },
+    {
+      "pipeline": "dense[bge-small-en-v1.5]",
+      "ndcg@10": 0.7127,
+      "recall@10": 0.8362,
+      "recall@100": 0.9417,
+      "mrr@10": 0.6822,
+      "latency_ms_p50": 17.5,
+      "latency_ms_p95": 28.04,
+      "index_s": 508.9
+    },
+    {
+      "pipeline": "hybrid(bm25+dense, rrf)",
+      "ndcg@10": 0.7198,
+      "recall@10": 0.8546,
+      "recall@100": 0.965,
+      "mrr@10": 0.6822,
+      "latency_ms_p50": 17.99,
+      "latency_ms_p95": 29.54,
+      "index_s": 0.0
+    },
+    {
+      "pipeline": "bm25 + rerank[ms-marco-MiniLM-L-6-v2@50]",
+      "ndcg@10": 0.6856,
+      "recall@10": 0.8051,
+      "recall@100": 0.9127,
+      "mrr@10": 0.6562,
+      "latency_ms_p50": 2340.75,
+      "latency_ms_p95": 2498.56,
+      "index_s": 0.0
+    },
+    {
+      "pipeline": "hybrid(bm25+dense, rrf) + rerank[ms-marco-MiniLM-L-6-v2@50]",
+      "ndcg@10": 0.6956,
+      "recall@10": 0.8256,
+      "recall@100": 0.965,
+      "mrr@10": 0.6638,
+      "latency_ms_p50": 2375.99,
+      "latency_ms_p95": 3572.49,
+      "index_s": 0.0
+    }
+  ]
+}
