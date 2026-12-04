@@ -14,8 +14,23 @@ env:
   LIMIT: ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
 
 jobs:
+  prepare:
+    # Download both datasets and embed both corpora once, so the parallel jobs start warm.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uv sync --locked
+      - uses: actions/cache@v6
+        with: { path: "data\ncache", key: "bench-data-${{ hashFiles('src/ragbench/data.py') }}" }
+      - run: |
+          uv run ragbench run --dataset scifact --pipeline dense --limit 1
+          uv run ragbench run --dataset nfcorpus --pipeline dense --limit 1
+          uv run python -c "from ragbench.data import load_verdicts; print(len(load_verdicts()), 'verdicts')"
+
   nfcorpus:
     # Retrieval only: NFCorpus has graded relevance but no verdicts to check answers against.
+    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -25,12 +40,15 @@ jobs:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.4.2
       - run: uv sync --locked
+      - uses: actions/cache@v6   # BEIR data and corpus embeddings (content-addressed file names)
+        with: { path: "data\ncache", key: "bench-data-${{ hashFiles('src/ragbench/data.py') }}" }
       - run: uv run ragbench run --dataset nfcorpus --pipeline "${{ matrix.pipeline }}" $LIMIT
       - uses: actions/upload-artifact@v7
         with: { name: "run-nfcorpus-${{ strategy.job-index }}", path: results/runs/ }
 
   scifact:
     # Retrieval and answers. Every LLM call goes through switchyard, which meters tokens and cost.
+    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 330
     strategy:
@@ -42,6 +60,8 @@ jobs:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.4.2
       - run: uv sync --locked
+      - uses: actions/cache@v6   # BEIR data and corpus embeddings (content-addressed file names)
+        with: { path: "data\ncache", key: "bench-data-${{ hashFiles('src/ragbench/data.py') }}" }
       - uses: ./.github/actions/llm-stack
         with: { model: "${{ inputs.model }}", api-key: "${{ env.LLM_API_KEY }}" }
       - run: |

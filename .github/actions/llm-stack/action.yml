@@ -28,6 +28,7 @@ runs:
           -v ~/ollama-models:/models "$OLLAMA_IMAGE"
         timeout 60 bash -c 'until curl -sf localhost:11434/api/version; do sleep 1; done'
         docker exec ollama ollama pull "${{ inputs.model }}"
+        sudo chown -R "$(id -u):$(id -g)" ~/ollama-models   # files are root-owned; let actions/cache read them
     - name: Start switchyard
       shell: bash
       run: |
