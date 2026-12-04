@@ -4,7 +4,7 @@ Require uv
 Set Shell bash
 Set FontSize 15
 Set Width 1280
-Set Height 620
+Set Height 540
 Set Padding 18
 Set TypingSpeed 25ms
 Set Theme "Catppuccin Mocha"

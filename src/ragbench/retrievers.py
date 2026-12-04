@@ -14,7 +14,10 @@ from typing import Protocol
 
 import bm25s
 import numpy as np
+import onnxruntime
 import Stemmer
+
+onnxruntime.set_default_logger_severity(3)  # errors only: hide hardware-probing warnings on CI runners
 
 Hit = tuple[str, float]
 CACHE_DIR = Path("cache")

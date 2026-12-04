@@ -269,7 +269,7 @@ def ask(args: argparse.Namespace) -> None:
         return
     t = time.perf_counter()
     a = generate.answer(llm, "demo", args.claim, [(d, text[d]) for d, _ in hits])
-    print(f"\n{llm.model} via gateway, {(time.perf_counter() - t):.1f} s, "
+    print(f"\nswitchyard alias '{llm.model}', {(time.perf_counter() - t):.1f} s, "
           f"{llm.prompt_tokens + llm.completion_tokens} tokens\n")
     cites = ", ".join(f"[{[d for d, _ in hits].index(c) + 1}]" for c in a.cited) or "none"
     print(f"  verdict:   {a.verdict}\n  citations: {cites}")

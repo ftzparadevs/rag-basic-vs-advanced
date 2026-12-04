@@ -24,11 +24,12 @@ runs:
       shell: bash
       run: |
         mkdir -p ~/ollama-models
-        docker run -d --name ollama --network host -e OLLAMA_MODELS=/models -e OLLAMA_CONTEXT_LENGTH=4096 \
+        # Run as the runner user so the model files stay readable by actions/cache.
+        docker run -d --name ollama --network host --user "$(id -u):$(id -g)" -e HOME=/tmp \
+          -e OLLAMA_MODELS=/models -e OLLAMA_CONTEXT_LENGTH=4096 \
           -v ~/ollama-models:/models "$OLLAMA_IMAGE"
         timeout 60 bash -c 'until curl -sf localhost:11434/api/version; do sleep 1; done'
         docker exec ollama ollama pull "${{ inputs.model }}"
-        sudo chown -R "$(id -u):$(id -g)" ~/ollama-models   # files are root-owned; let actions/cache read them
     - name: Start switchyard
       shell: bash
       run: |
