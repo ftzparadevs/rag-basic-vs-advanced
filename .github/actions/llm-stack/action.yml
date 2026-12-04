@@ -12,7 +12,7 @@ runs:
       with:
         path: ~/ollama-models
         key: ollama-${{ inputs.model }}
-    - uses: sigstore/cosign-installer@v4
+    - uses: sigstore/cosign-installer@v4.1.4
     - name: Verify the gateway image was built and signed by the switchyard release workflow
       shell: bash
       run: |
