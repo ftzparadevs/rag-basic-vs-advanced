@@ -88,9 +88,9 @@ It is not in the tables above yet: those were produced without any API key.
 
 ```mermaid
 flowchart LR
-    D[(BEIR corpus<br/>+ judged queries)] --> B[BM25<br/>stemmed, k1=0.9 b=0.4]
+    D[(BEIR corpus<br/>+ judged queries)] --> B["BM25<br/>stemmed, k1=0.9 b=0.4"]
     D --> E[bge-small embeddings<br/>exact cosine]
-    B --> F[RRF fusion<br/>1 / (60 + rank)]
+    B --> F["RRF fusion<br/>1 / (60 + rank)"]
     E --> F
     B --> R1[cross-encoder<br/>rerank top 50]
     F --> R2[cross-encoder<br/>rerank top 50]
