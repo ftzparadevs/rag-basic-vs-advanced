@@ -4,19 +4,19 @@
   "pipeline": "closed-book",
   "queries": 300,
   "docs": 5183,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "machine": "x86_64, 4 threads, CPU only"
  },
  "answers": {
-  "accuracy": 0.3667,
-  "grounded": 0.0933,
+  "accuracy": 0.3833,
+  "grounded": 0.09,
   "evidence_shown": 0.0,
-  "invalid_citation": 0.0267,
+  "invalid_citation": 0.0333,
   "unparsed": 0.0,
-  "macro_f1": 0.364,
+  "macro_f1": 0.3793,
   "top_k": 0,
-  "llm_latency_ms_p50": 4007.0,
-  "llm_latency_ms_p95": 4595.7,
+  "llm_latency_ms_p50": 2532.8,
+  "llm_latency_ms_p95": 2873.0,
   "samples": [
    {
     "claim": "1",
@@ -27,10 +27,10 @@
    },
    {
     "claim": "3",
-    "verdict": "CONTRADICT",
+    "verdict": "SUPPORT",
     "gold": "SUPPORT",
     "cited": [],
-    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": []}"
    },
    {
     "claim": "5",
@@ -76,10 +76,10 @@
    },
    {
     "claim": "50",
-    "verdict": "CONTRADICT",
+    "verdict": "NOT_ENOUGH_INFO",
     "gold": "SUPPORT",
     "cited": [],
-    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
    },
    {
     "claim": "51",
@@ -118,10 +118,10 @@
    },
    {
     "claim": "70",
-    "verdict": "CONTRADICT",
+    "verdict": "SUPPORT",
     "gold": "SUPPORT",
     "cited": [],
-    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": []}"
    },
    {
     "claim": "72",
@@ -335,10 +335,10 @@
    },
    {
     "claim": "213",
-    "verdict": "SUPPORT",
+    "verdict": "CONTRADICT",
     "gold": "NOT_ENOUGH_INFO",
     "cited": [],
-    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
    },
    {
     "claim": "216",
@@ -426,10 +426,10 @@
    },
    {
     "claim": "249",
-    "verdict": "NOT_ENOUGH_INFO",
+    "verdict": "CONTRADICT",
     "gold": "CONTRADICT",
     "cited": [],
-    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
    },
    {
     "claim": "261",
@@ -454,10 +454,10 @@
    },
    {
     "claim": "274",
-    "verdict": "CONTRADICT",
+    "verdict": "NOT_ENOUGH_INFO",
     "gold": "CONTRADICT",
     "cited": [],
-    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
    },
    {
     "claim": "275",
@@ -699,10 +699,10 @@
    },
    {
     "claim": "478",
-    "verdict": "NOT_ENOUGH_INFO",
+    "verdict": "CONTRADICT",
     "gold": "NOT_ENOUGH_INFO",
     "cited": [],
-    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
    },
    {
     "claim": "491",
@@ -909,10 +909,10 @@
    },
    {
     "claim": "587",
-    "verdict": "SUPPORT",
+    "verdict": "CONTRADICT",
     "gold": "NOT_ENOUGH_INFO",
     "cited": [],
-    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
    },
    {
     "claim": "589",
@@ -933,7 +933,7 @@
     "verdict": "SUPPORT",
     "gold": "SUPPORT",
     "cited": [],
-    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1, 2, 3]}"
    },
    {
     "claim": "598",
@@ -982,7 +982,7 @@
     "verdict": "SUPPORT",
     "gold": "NOT_ENOUGH_INFO",
     "cited": [],
-    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": [1, 2, 3]}"
    },
    {
     "claim": "641",
@@ -1245,10 +1245,10 @@
    },
    {
     "claim": "811",
-    "verdict": "NOT_ENOUGH_INFO",
+    "verdict": "CONTRADICT",
     "gold": "CONTRADICT",
     "cited": [],
-    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
    },
    {
     "claim": "814",
@@ -1378,17 +1378,17 @@
    },
    {
     "claim": "882",
-    "verdict": "NOT_ENOUGH_INFO",
+    "verdict": "CONTRADICT",
     "gold": "CONTRADICT",
     "cited": [],
-    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
    },
    {
     "claim": "887",
-    "verdict": "NOT_ENOUGH_INFO",
+    "verdict": "CONTRADICT",
     "gold": "NOT_ENOUGH_INFO",
     "cited": [],
-    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
    },
    {
     "claim": "903",
@@ -1525,10 +1525,10 @@
    },
    {
     "claim": "1014",
-    "verdict": "CONTRADICT",
+    "verdict": "NOT_ENOUGH_INFO",
     "gold": "NOT_ENOUGH_INFO",
     "cited": [],
-    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
    },
    {
     "claim": "1019",
@@ -1693,10 +1693,10 @@
    },
    {
     "claim": "1150",
-    "verdict": "NOT_ENOUGH_INFO",
+    "verdict": "CONTRADICT",
     "gold": "SUPPORT",
     "cited": [],
-    "raw": "{\"verdict\": \"NOT_ENOUGH_INFO\", \"citations\": []}"
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
    },
    {
     "claim": "1163",
@@ -1784,10 +1784,10 @@
    },
    {
     "claim": "1202",
-    "verdict": "CONTRADICT",
+    "verdict": "SUPPORT",
     "gold": "SUPPORT",
     "cited": [],
-    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": []}"
    },
    {
     "claim": "1204",
@@ -2015,10 +2015,10 @@
    },
    {
     "claim": "1336",
-    "verdict": "SUPPORT",
+    "verdict": "CONTRADICT",
     "gold": "CONTRADICT",
     "cited": [],
-    "raw": "{\"verdict\": \"SUPPORT\", \"citations\": []}"
+    "raw": "{\"verdict\": \"CONTRADICT\", \"citations\": []}"
    },
    {
     "claim": "1337",
@@ -2123,7 +2123,7 @@
  "per_query": {
   "accuracy": {
    "1": 1.0,
-   "3": 0.0,
+   "3": 1.0,
    "5": 0.0,
    "13": 1.0,
    "36": 0.0,
@@ -2136,7 +2136,7 @@
    "54": 1.0,
    "56": 0.0,
    "57": 0.0,
-   "70": 0.0,
+   "70": 1.0,
    "72": 0.0,
    "75": 0.0,
    "94": 0.0,
@@ -2180,11 +2180,11 @@
    "238": 1.0,
    "239": 0.0,
    "248": 0.0,
-   "249": 0.0,
+   "249": 1.0,
    "261": 1.0,
    "268": 1.0,
    "269": 1.0,
-   "274": 1.0,
+   "274": 0.0,
    "275": 0.0,
    "279": 0.0,
    "294": 0.0,
@@ -2219,7 +2219,7 @@
    "443": 1.0,
    "452": 1.0,
    "475": 1.0,
-   "478": 1.0,
+   "478": 0.0,
    "491": 1.0,
    "501": 0.0,
    "502": 0.0,
@@ -2297,7 +2297,7 @@
    "800": 0.0,
    "805": 0.0,
    "808": 0.0,
-   "811": 0.0,
+   "811": 1.0,
    "814": 1.0,
    "820": 0.0,
    "821": 0.0,
@@ -2316,8 +2316,8 @@
    "873": 1.0,
    "879": 1.0,
    "880": 0.0,
-   "882": 0.0,
-   "887": 1.0,
+   "882": 1.0,
+   "887": 0.0,
    "903": 1.0,
    "904": 0.0,
    "907": 0.0,
@@ -2337,7 +2337,7 @@
    "985": 0.0,
    "993": 0.0,
    "1012": 1.0,
-   "1014": 0.0,
+   "1014": 1.0,
    "1019": 1.0,
    "1020": 0.0,
    "1021": 0.0,
@@ -2374,7 +2374,7 @@
    "1197": 0.0,
    "1199": 0.0,
    "1200": 0.0,
-   "1202": 0.0,
+   "1202": 1.0,
    "1204": 0.0,
    "1207": 1.0,
    "1213": 0.0,
@@ -2407,7 +2407,7 @@
    "1320": 1.0,
    "1332": 0.0,
    "1335": 1.0,
-   "1336": 0.0,
+   "1336": 1.0,
    "1337": 1.0,
    "1339": 1.0,
    "1344": 0.0,
@@ -2521,7 +2521,7 @@
    "443": 0.0,
    "452": 0.0,
    "475": 0.0,
-   "478": 1.0,
+   "478": 0.0,
    "491": 1.0,
    "501": 0.0,
    "502": 0.0,
@@ -2619,7 +2619,7 @@
    "879": 0.0,
    "880": 0.0,
    "882": 0.0,
-   "887": 1.0,
+   "887": 0.0,
    "903": 0.0,
    "904": 0.0,
    "907": 0.0,
@@ -2639,7 +2639,7 @@
    "985": 0.0,
    "993": 0.0,
    "1012": 0.0,
-   "1014": 0.0,
+   "1014": 1.0,
    "1019": 0.0,
    "1020": 0.0,
    "1021": 0.0,
@@ -2729,12 +2729,12 @@
  "llm": {
   "model": "rag",
   "prompt_tokens": 34661,
-  "completion_tokens": 4984,
+  "completion_tokens": 4998,
   "gateway": {
-   "cost_usd": 0.005958,
+   "cost_usd": 0.005965,
    "requests": 300.0,
    "input_tokens": 34661.0,
-   "output_tokens": 4984.0
+   "output_tokens": 4998.0
   }
  }
 }

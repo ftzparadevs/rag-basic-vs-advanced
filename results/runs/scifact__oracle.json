@@ -4,7 +4,7 @@
   "pipeline": "oracle",
   "queries": 300,
   "docs": 5183,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "machine": "x86_64, 4 threads, CPU only"
  },
  "answers": {
@@ -15,8 +15,8 @@
   "unparsed": 0.0,
   "macro_f1": 0.5385,
   "top_k": 3,
-  "llm_latency_ms_p50": 13568.0,
-  "llm_latency_ms_p95": 23033.1,
+  "llm_latency_ms_p50": 13628.2,
+  "llm_latency_ms_p95": 23399.0,
   "samples": [
    {
     "claim": "1",

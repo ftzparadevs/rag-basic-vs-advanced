@@ -4,7 +4,7 @@
   "pipeline": "dense",
   "queries": 300,
   "docs": 5183,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "machine": "x86_64, 4 threads, CPU only",
   "index_s": 0.0,
   "name": "dense[bge-small-en-v1.5]"
@@ -15,7 +15,7 @@
   "recall@100": 0.9417,
   "mrr@10": 0.6822,
   "latency_ms_p50": 18.0,
-  "latency_ms_p95": 29.0
+  "latency_ms_p95": 42.0
  },
  "per_query": {
   "ndcg@10": {
@@ -1839,8 +1839,8 @@
   "unparsed": 0.0,
   "macro_f1": 0.4625,
   "top_k": 3,
-  "llm_latency_ms_p50": 11495.3,
-  "llm_latency_ms_p95": 14567.9,
+  "llm_latency_ms_p50": 27304.6,
+  "llm_latency_ms_p95": 33871.8,
   "samples": [
    {
     "claim": "1",

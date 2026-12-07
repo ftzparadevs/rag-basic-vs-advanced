@@ -4,7 +4,7 @@
   "pipeline": "multiquery",
   "queries": 300,
   "docs": 5183,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "machine": "x86_64, 4 threads, CPU only",
   "index_s": 0.6,
   "name": "multiquery[rag] + hybrid(bm25+dense, rrf)"
@@ -14,8 +14,8 @@
   "recall@10": 0.8618,
   "recall@100": 0.9633,
   "mrr@10": 0.6607,
-  "latency_ms_p50": 5591.9,
-  "latency_ms_p95": 12537.8
+  "latency_ms_p50": 5693.0,
+  "latency_ms_p95": 12269.9
  },
  "per_query": {
   "ndcg@10": {
@@ -1839,8 +1839,8 @@
   "unparsed": 0.0,
   "macro_f1": 0.4285,
   "top_k": 3,
-  "llm_latency_ms_p50": 20025.6,
-  "llm_latency_ms_p95": 24728.3,
+  "llm_latency_ms_p50": 20306.1,
+  "llm_latency_ms_p95": 24958.8,
   "samples": [
    {
     "claim": "1",

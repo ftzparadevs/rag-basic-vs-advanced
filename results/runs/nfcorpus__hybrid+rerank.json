@@ -4,9 +4,9 @@
   "pipeline": "hybrid+rerank",
   "queries": 323,
   "docs": 3633,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "machine": "x86_64, 4 threads, CPU only",
-  "index_s": 354.8,
+  "index_s": 620.6,
   "name": "hybrid(bm25+dense, rrf) + rerank[ms-marco-MiniLM-L-6-v2@50]"
  },
  "retrieval": {
@@ -14,8 +14,8 @@
   "recall@10": 0.1687,
   "recall@100": 0.3115,
   "mrr@10": 0.5828,
-  "latency_ms_p50": 2410.0,
-  "latency_ms_p95": 3567.3
+  "latency_ms_p50": 4293.1,
+  "latency_ms_p95": 4412.7
  },
  "per_query": {
   "ndcg@10": {

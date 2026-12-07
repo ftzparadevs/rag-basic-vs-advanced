@@ -4,9 +4,9 @@
   "pipeline": "hybrid",
   "queries": 300,
   "docs": 5183,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "machine": "x86_64, 4 threads, CPU only",
-  "index_s": 0.6,
+  "index_s": 0.4,
   "name": "hybrid(bm25+dense, rrf)"
  },
  "retrieval": {
@@ -14,8 +14,8 @@
   "recall@10": 0.8546,
   "recall@100": 0.965,
   "mrr@10": 0.6822,
-  "latency_ms_p50": 30.0,
-  "latency_ms_p95": 53.0
+  "latency_ms_p50": 12.0,
+  "latency_ms_p95": 25.4
  },
  "per_query": {
   "ndcg@10": {
@@ -1839,8 +1839,8 @@
   "unparsed": 0.0,
   "macro_f1": 0.438,
   "top_k": 3,
-  "llm_latency_ms_p50": 20190.5,
-  "llm_latency_ms_p95": 25347.5,
+  "llm_latency_ms_p50": 11906.8,
+  "llm_latency_ms_p95": 14916.6,
   "samples": [
    {
     "claim": "1",
